@@ -80,6 +80,9 @@ I'm a passionate tech enthusiast who loves exploring new technologies and contin
 </table>
 
 ---
+ Featured Projects 🚀
+
+ 1. [Customer Churn Prediction](https://customer-churn-prediction-3hte.vercel.app/)
 ## Contributions 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrhx01/mrhx01/output-pacman/pacman-contribution-graph-dark.svg">
@@ -110,6 +113,3 @@ I'm a passionate tech enthusiast who loves exploring new technologies and contin
   </a>
 
 </p>
- Featured Projects 🚀
-
- 1. [Customer Churn Prediction](https://customer-churn-prediction-3hte.vercel.app/)
