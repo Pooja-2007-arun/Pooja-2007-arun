@@ -110,3 +110,6 @@ I'm a passionate tech enthusiast who loves exploring new technologies and contin
   </a>
 
 </p>
+ Featured Projects 🚀
+
+ 1. [Customer Churn Prediction](https://customer-churn-prediction-3hte.vercel.app/)
