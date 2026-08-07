@@ -83,7 +83,7 @@ I'm a passionate tech enthusiast who loves exploring new technologies and contin
  Featured Projects 🚀
 
  1. [Customer Churn Prediction](https://customer-churn-prediction-3hte.vercel.app/)
- 2. [EduVerse]
+ 2. [EduVerse](https://www.figma.com/design/gBWMu11U1e7A0dKsuHikJ7/Eduverse-Education-app?node-id=0-1&m=dev&t=5qfKAD82D6KlaQss-1)
 ## Contributions 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrhx01/mrhx01/output-pacman/pacman-contribution-graph-dark.svg">
